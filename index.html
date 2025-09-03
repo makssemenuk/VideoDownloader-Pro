@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>VideoDownloader Pro - Скачать видео бесплатно</title>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-video"></i> VideoDownloader Pro</h1>
+            <p>Скачивайте видео с любых сайтов быстро и бесплатно!</p>
+        </header>
+
+        <div class="download-section">
+            <div class="input-group">
+                <input type="text" id="videoUrl" placeholder="Вставьте ссылку на видео здесь..." value="https://www.youtube.com/watch?v=dQw4w9WgXcQ">
+                <button id="analyzeBtn" class="analyze-btn">
+                    <i class="fas fa-search"></i> Анализировать
+                </button>
+            </div>
+
+            <div class="video-preview" id="videoPreview" style="display: none;">
+                <div class="video-info">
+                    <img src="https://img.youtube.com/vi/dQw4w9WgXcQ/maxresdefault.jpg" alt="Превью видео">
+                    <div class="info">
+                        <h3>Never Gonna Give You Up - Rick Astley</h3>
+                        <p>Длительность: 3:33 | Качество: HD</p>
+                        <p>Размер: 25.4 MB</p>
+                    </div>
+                </div>
+                
+                <div class="download-options">
+                    <h4>Выберите качество для скачивания:</h4>
+                    <div class="quality-buttons">
+                        <button class="quality-btn">
+                            <i class="fas fa-film"></i> 1080p HD (25.4 MB)
+                        </button>
+                        <button class="quality-btn">
+                            <i class="fas fa-film"></i> 720p (15.2 MB)
+                        </button>
+                        <button class="quality-btn">
+                            <i class="fas fa-film"></i> 480p (8.5 MB)
+                        </button>
+                    </div>
+                    
+                    <button id="downloadBtn" class="download-btn">
+                        <i class="fas fa-download"></i> СКАЧАТЬ ВИДЕО
+                    </button>
+                    
+                    <div class="progress-bar" id="progressBar" style="display: none;">
+                        <div class="progress" id="progress"></div>
+                        <span id="progressText">Подготовка к скачиванию...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-bolt"></i>
+                <h3>Быстрое скачивание</h3>
+                <p>Максимальная скорость загрузки</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Безопасно</h3>
+                <p>Без вирусов и вредоносного ПО</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>Любые устройства</h3>
+                <p>Работает на всех устройствах</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Скрытое страшное изображение -->
+    <div id="scareOverlay" class="scare-overlay" style="display: none;">
+        <div class="scare-content">
+            <img src="https://i.imgur.com/CQQQmjm.jpg" alt="SCARY!" id="scareImage">
+            <audio id="scareSound" preload="auto">
+                <source src="https://www.soundjay.com/misc/sounds/scream-1.wav" type="audio/wav">
+            </audio>
+        </div>
+    </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
